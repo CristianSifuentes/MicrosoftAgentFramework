@@ -1,0 +1,22 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net11.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <RootNamespace>AgentesRapido</RootNamespace>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!-- AIAgent, ChatClientAgent, AgentSession, middleware y proveedores de contexto -->
+    <PackageReference Include="Microsoft.Agents.AI" Version="1.29.0" />
+    <!-- WorkflowBuilder, Executor, AgentWorkflowBuilder (secuencial, concurrente, handoff) -->
+    <PackageReference Include="Microsoft.Agents.AI.Workflows" Version="1.29.0" />
+    <!-- Solo para la última lección: el adaptador de OpenAI. Nada más en el proyecto depende de él. -->
+    <PackageReference Include="Microsoft.Extensions.AI.OpenAI" Version="11.1.0" />
+    <!-- UseDistributedCache en la lección de latencia -->
+    <PackageReference Include="Microsoft.Extensions.Caching.Memory" Version="11.0.1" />
+  </ItemGroup>
+
+</Project>

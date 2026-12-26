@@ -1,0 +1,15 @@
+# .NET
+bin/
+obj/
+*.user
+*.suo
+.vs/
+.vscode/
+.idea/
+TestResults/
+*.trx
+# Secretos locales
+.env
+appsettings.*.local.json
+# macOS
+.DS_Store
